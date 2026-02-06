@@ -1,0 +1,27 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environments
+venv/
+env/
+.env
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints
+
+# Datasets (Do not upload raw data to GitHub)
+dataset/
+data/
+*.zip
+*.tar.gz
+
+# YOLO Training Artifacts
+runs/
+*.pt
+*.onnx
+
+# OS-specific files
+.DS_Store
+Thumbs.db
